@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>AI น้องผมบอนด์</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bald-ai">
+  <div class="ai-title">👩🏻‍🦲 AI น้องผมบอนด์</div>
+
+  <div class="mode-switch">
+    <button onclick="setMode('fun')">😂 กวน</button>
+    <button onclick="setMode('serious')">🧠 จริงจัง</button>
+    <button onclick="setMode('ritual')">🎭 พิธี</button>
+    <button onclick="setMode('oracle')">🔮 ทำนาย</button>
+  </div>
+
+  <div class="chat-box" id="chatBox"></div>
+  <div class="match-score" id="matchScore"></div>
+
+  <div class="input-box">
+    <input id="userInput" placeholder="พิมพ์คุยกับน้องผมบอนด์...">
+    <button onclick="sendMsg()">ส่ง</button>
+  </div>
+
+  <div class="teach-box">
+    <h4>🧠 สอนน้องผมบอนด์</h4>
+    <input id="teachQ" placeholder="keyword (คั่นด้วย ,)">
+    <textarea id="teachA" placeholder="คำตอบ"></textarea>
+    <button onclick="teach()">บันทึก</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
